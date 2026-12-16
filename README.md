@@ -6,7 +6,8 @@ Simurgh is a small desktop companion you can talk to. Speak near it, and it list
 
 It is inspired by the Simurgh, the wise mythical bird of the Persian *Shahnameh*. It is drawn in a paper-cut style and lives on a round 1.28" display.
 
-<!-- Demo video: open this file on GitHub, click Edit, and drag simurgh_demo.mp4 onto this line. -->
+https://github.com/user-attachments/assets/52b386c4-4c6b-46b1-9afd-66dce78b0bd4
+
 
 ## How it works
 
