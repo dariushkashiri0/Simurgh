@@ -111,9 +111,6 @@ With three separate steps, each one has to finish before the next can start. Get
 Some lessons along the way:
 - **Free-tier limits shape design:** the first voice model allowed only 10 replies a day, so the voice pipeline moved to DeepSeek. The trade-off is that the Simurgh speaks English only, because DeepSeek's speech services do not support Persian.
 - **Crackling audio** had two causes: digital clipping when the volume was above 100%, and playing audio while it was still downloading (buffer underrun). Downloading first, then playing, fixed it.
-- **Check the code against the real wiring:** the display's reset pin was on GPIO 46, not GPIO 8 as the early code said.
-
-I built this with help from AI tools and made a point of learning every line along the way.
 
 ## Future work
 
